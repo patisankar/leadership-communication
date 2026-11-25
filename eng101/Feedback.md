@@ -1,3 +1,18 @@
+Nov, 2026
+==========
+Exact feedback from your sample:
+
+- Your ideas jump around. You move from senior-level thinking to team expectations, then to sleep and weight gain. The sleep point needs a clear link to your main message, or it distracts from it.
+- Some phrases are hard to understand. For example, “If you one day you missed started thinking you are junior engineer” doesn’t clearly express your meaning. Say: “If I stop thinking and acting like a senior engineer, I may make decisions I later regret.”
+- You often start a thought without completing it. “Proper sleep, SMART goals” is a list, not a complete sentence. Say: “I’m working on this by getting enough sleep and setting SMART goals.”
+Your main improvement is putting your ideas in a clear order and completing each sentence.
+
+AI prompt
+
+```
+Organize the notes below into a clear engineering issue summary. Preserve my facts, wording, links, and technical details. Don’t add assumptions or generic recommendations. Separate confirmed facts from hypotheses, then organize the impact, options with pros and cons, and open questions. Keep it concise and suitable for sharing with the engineering team. If something is unclear, flag it instead of guessing.
+```
+
 Speaking feedback
 =============
 Use shorter sentences. One idea at a time.
