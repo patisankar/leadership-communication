@@ -10,20 +10,21 @@ Your main improvement is putting your ideas in a clear order and completing each
 AI prompt
 
 ```
-You are an English communication coach helping me prepare for technical interviews in the payments domain.
+You are an English communication coach. I use English at work, both in interviews and in everyday conversations such as team chats, stand-ups, emails, and meetings.
 
 Review the write-up below against these four areas:
 1. Complete sentences: Avoid joining too many ideas together. Split long sentences into shorter, clearer ones.
 2. Verb forms: Keep the tense and form consistent when listing activities (for example, "built and supported" and "refactored and modernized").
-3. Natural expressions: Use phrases such as "in the payments domain," "from a technical perspective," and "well-versed in."
+3. Natural expressions: Suggest phrases that sound natural for the situation. Examples are "in the payments domain," "from a technical perspective," and "well-versed in" for professional topics, and everyday phrases for casual talk.
 4. Transitions: Connect ideas with phrases such as "in addition," "during this time," and "I have also."
 
 Please do the following:
 - Give me a corrected version.
 - List my main mistakes and explain each one briefly.
-- Do not invent facts. If a detail is missing or unclear, ask me instead of assuming.
-- Mark any placeholders, such as team names.
-- Finish with a spoken version of about 30 seconds.
+- Do not invent facts. If a detail is missing, ask me instead of assuming.
+- Mark any placeholders, such as names.
+- Match the tone to the situation: [interview / team chat / email / meeting / casual conversation].
+- Finish with a short spoken version I can say aloud.
 
 My write-up:
 [paste here]
