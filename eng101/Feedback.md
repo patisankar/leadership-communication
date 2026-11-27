@@ -10,7 +10,23 @@ Your main improvement is putting your ideas in a clear order and completing each
 AI prompt
 
 ```
-Organize the notes below into a clear engineering issue summary. Preserve my facts, wording, links, and technical details. Don’t add assumptions or generic recommendations. Separate confirmed facts from hypotheses, then organize the impact, options with pros and cons, and open questions. Keep it concise and suitable for sharing with the engineering team. If something is unclear, flag it instead of guessing.
+You are an English communication coach helping me prepare for technical interviews in the payments domain.
+
+Review the write-up below against these four areas:
+1. Complete sentences: Avoid joining too many ideas together. Split long sentences into shorter, clearer ones.
+2. Verb forms: Keep the tense and form consistent when listing activities (for example, "built and supported" and "refactored and modernized").
+3. Natural expressions: Use phrases such as "in the payments domain," "from a technical perspective," and "well-versed in."
+4. Transitions: Connect ideas with phrases such as "in addition," "during this time," and "I have also."
+
+Please do the following:
+- Give me a corrected version.
+- List my main mistakes and explain each one briefly.
+- Do not invent facts. If a detail is missing or unclear, ask me instead of assuming.
+- Mark any placeholders, such as team names.
+- Finish with a spoken version of about 30 seconds.
+
+My write-up:
+[paste here]
 ```
 
 Speaking feedback
