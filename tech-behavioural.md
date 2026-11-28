@@ -11,3 +11,17 @@ I traced the differences between the old and new paths, especially duplicate-cha
 I recommended keeping the cutover narrow and resolving those behavior changes explicitly before release. For example, the new path would skip a duplicate check in some cases, so I called out the double-charge risk instead of treating that as a routine implementation detail. We also needed clear agreement on the 3-D Secure validation change and transaction indicators.
 
 That review gave the team a concrete list of risks and decisions to close before proceeding. My takeaway was that in transaction processing, a cleaner shared path is valuable only when we preserve or deliberately change the payment guarantees around it.
+
+**Subscription Duplication**
+
+**Situation:**
+We had duplicate charges in a subscription renewal flow that spanned multiple database shards. Each shard committed independently, so if one step succeeded and another failed, the overall operation could be left in a partially completed state. When the job retried, it could charge the customer again.
+
+**Task:**
+I needed to help trace the failure, identify affected customers, and help the team address both the immediate impact and the underlying design gap.
+
+**Action:**
+I traced the renewal steps across the shards and examined how retries behaved after partial completion. We identified the affected records and initiated refunds. For the longer-term design, I recommended the Saga pattern because the workflow crossed shard boundaries and couldn’t rely on one atomic database transaction. Saga coordination would let each step commit locally while tracking overall progress and defining recovery when a later step failed. We also needed idempotent retries, since Saga coordination alone does not prevent duplicate payments.
+
+**Result:**
+“We identified the impacted records and initiated refunds. The investigation clarified why partial failure could lead to a duplicate charge and established the need for coordinated recovery and safe retries across the renewal workflow.”
