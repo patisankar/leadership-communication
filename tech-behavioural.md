@@ -1,3 +1,7 @@
+### Executive Summary
+
+Senior software engineer with 15+ years of experience building and evolving large-scale platforms, including payment infrastructure that supports high-volume transactions. I take complex, cross-service problems from investigation through design, delivery, and operational follow-through, with a focus on reliability, safe change, and making platform capabilities easier for teams to use. Recent work includes modernizing payment and webhook workflows and improving delivery pipelines across 11 applications, reducing deployment time from about a day to five minutes. I also mentor engineers and work across teams to deliver durable solutions.
+
 
 **Q) Tell me about a time you faced a major technical challenge on a business-critical system. 
 How did you decide what approach to take, and what trade-offs did you consider?**
