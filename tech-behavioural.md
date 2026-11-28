@@ -12,7 +12,7 @@ I recommended keeping the cutover narrow and resolving those behavior changes ex
 
 That review gave the team a concrete list of risks and decisions to close before proceeding. My takeaway was that in transaction processing, a cleaner shared path is valuable only when we preserve or deliberately change the payment guarantees around it.
 
-**Subscription Duplication**
+### Subscription Duplication
 
 **Situation:**
 We had duplicate charges in a subscription renewal flow that spanned multiple database shards. Each shard committed independently, so if one step succeeded and another failed, the overall operation could be left in a partially completed state. When the job retried, it could charge the customer again.
@@ -25,3 +25,16 @@ I traced the renewal steps across the shards and examined how retries behaved af
 
 **Result:**
 “We identified the impacted records and initiated refunds. The investigation clarified why partial failure could lead to a duplicate charge and established the need for coordinated recovery and safe retries across the renewal workflow.”
+
+### Webhooks Migration
+**Situation:**
+Our legacy webhook delivery system was built around job processing and SQS. It struggled to deliver reliably, and processing slowed during peak traffic. It also required significant manual effort to operate.
+
+**Task:**
+Our goal was to modernize the delivery path so it could handle higher throughput and peak loads, improve availability, and reduce operational overhead. Runtime efficiency mattered because it affected billing.
+
+**Action:**
+I helped drive the technical evaluation. We built proofs of concept using TypeScript and Java on AWS Lambda, comparing runtime performance, throughput, and cost. We also evaluated Kafka as a persistent event stream to decouple webhook generation from delivery and absorb traffic spikes. The trade-off was taking on the complexity and migration effort of a new distributed design to improve scalability and reduce manual intervention.
+
+**Result:**
+We completed the migration over two quarters and delivered a cloud-native, Kafka-based webhook path designed to meet those reliability and scaling needs.
