@@ -2,6 +2,9 @@
 
 Senior software engineer with 15+ years of experience building and improving large-scale distributed systems, including payment platforms serving merchants at high volume. I stay hands-on and own work from requirements and design through implementation, launch, and production follow-up, making deliberate tradeoffs around reliability, performance, and safe iteration. At PayPal/Braintree, I’ve modernized payment and webhook workflows, built APIs and service integrations, and improved delivery across 11 applications, reducing deployment time from about a day to five minutes. I bring a clear engineering point of view, seek input across teams, and focus on shipping dependable capabilities that solve real merchant needs.
 
+Ref - https://job-boards.greenhouse.io/adyen/jobs/7919162?gh_src=36f976a71
+
+https://stripe.com/careers/listing/backend-engineer-core-technology/6042172?gh_src=73vnei
 
 **Q) Tell me about a time you faced a major technical challenge on a business-critical system. 
 How did you decide what approach to take, and what trade-offs did you consider?**
