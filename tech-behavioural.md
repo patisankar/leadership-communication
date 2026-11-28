@@ -1,6 +1,6 @@
 ### Executive Summary
 
-Senior software engineer with 15+ years of experience building and evolving large-scale platforms, including payment infrastructure that supports high-volume transactions. I take complex, cross-service problems from investigation through design, delivery, and operational follow-through, with a focus on reliability, safe change, and making platform capabilities easier for teams to use. Recent work includes modernizing payment and webhook workflows and improving delivery pipelines across 11 applications, reducing deployment time from about a day to five minutes. I also mentor engineers and work across teams to deliver durable solutions.
+Senior software engineer with 15+ years of experience building and improving large-scale distributed systems, including payment platforms serving merchants at high volume. I stay hands-on and own work from requirements and design through implementation, launch, and production follow-up, making deliberate tradeoffs around reliability, performance, and safe iteration. At PayPal/Braintree, I’ve modernized payment and webhook workflows, built APIs and service integrations, and improved delivery across 11 applications, reducing deployment time from about a day to five minutes. I bring a clear engineering point of view, seek input across teams, and focus on shipping dependable capabilities that solve real merchant needs.
 
 
 **Q) Tell me about a time you faced a major technical challenge on a business-critical system. 
