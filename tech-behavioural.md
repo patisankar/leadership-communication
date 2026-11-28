@@ -1,0 +1,13 @@
+
+**Q) Tell me about a time you faced a major technical challenge on a business-critical system. 
+How did you decide what approach to take, and what trade-offs did you consider?**
+
+A major challenge I worked on was moving subscription sign-up charges and plan-change proration onto a shared transaction-processing path. 
+
+The business goal was to support capabilities such as network tokens and smart retries, while preserving the existing payment behavior.
+
+I traced the differences between the old and new paths, especially duplicate-charge protection, 3-D Secure amount validation, and recurring transaction indicators. The key trade-off was consistency and future capability versus introducing behavior changes into a payment flow where a mistake could mean a failed charge or a duplicate charge.
+
+I recommended keeping the cutover narrow and resolving those behavior changes explicitly before release. For example, the new path would skip a duplicate check in some cases, so I called out the double-charge risk instead of treating that as a routine implementation detail. We also needed clear agreement on the 3-D Secure validation change and transaction indicators.
+
+That review gave the team a concrete list of risks and decisions to close before proceeding. My takeaway was that in transaction processing, a cleaner shared path is valuable only when we preserve or deliberately change the payment guarantees around it.
