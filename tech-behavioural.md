@@ -38,3 +38,16 @@ I helped drive the technical evaluation. We built proofs of concept using TypeSc
 
 **Result:**
 We completed the migration over two quarters and delivered a cloud-native, Kafka-based webhook path designed to meet those reliability and scaling needs.
+
+### Shadow Vaulting
+**Situation:**
+“We’re adding support for transactions using cards that merchants store in their own external vaults. Our existing payment and retry flows were built mainly around internally vaulted cards, so we couldn’t assume the same card data, state, or retry behavior for external vault transactions.”
+
+**Task:**
+“My focus is to help extend the flow while preserving fraud checks and preventing retries from using stale or invalid card information.”
+
+**Action:**
+“I’m working through which retry strategies are valid for external vaulted cards instead of assuming every existing strategy applies. A key case is an account updater response: if it provides an updated card, that update needs to carry into the retry while keeping the original transaction context. If the external card is invalid, the retry should stop. We also need to keep this behavior scoped so it doesn’t accidentally change the network-token path.”
+
+**Result:**
+“The work is ongoing. We’re defining the eligibility and card-state rules needed to support external-vault retries safely. The main trade-off is expanding the transaction flow to support merchant-managed cards while keeping fraud decisions and retry behavior correct.”
